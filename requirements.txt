@@ -1,4 +1,4 @@
-viam-sdk==0.85.2
+viam-sdk==0.86.0
 dt-apriltags
 numpy
 opencv-python
